@@ -31,7 +31,9 @@ Restart `dsh web` so the host half and the served client bundle are picked up.
 
 ## Version compatibility
 
-Works on DSH `0.1.0-rc.6` and later, including `0.2.x`. Two runtime changes are handled here:
+Version `0.2.0` supports DSH `0.4.0-alpha.1` (`engines.dsh: ^0.4.0-alpha.1`). The client now injects `@deepseek-ai/dsh-client-ui-model-selection` (the DSH 0.4 provider of `modelDirectories`) instead of the removed `@deepseek-ai/dsh-client-runtime`.
+
+Earlier `0.1.x` releases supported DSH `0.1.0-rc.6` and `0.2.x`. The following runtime changes remain handled here:
 
 - `@deepseek-ai/dsh-settings` no longer exports `settingsNamespace` (the import was unused).
 - Typert strict codecs now require a `create()` factory — the result codec in both the host manifest (`typert.host.js`) and the client contribution (`client.js`) uses `create`, not `schema`.

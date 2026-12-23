@@ -1,6 +1,6 @@
 {
   "name": "dsh-opencode-go-usage",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "DeepSeek Harness web plugin: live OpenCode Go usage readout in the chat composer dock band",
   "license": "MIT",
   "type": "module",
@@ -21,11 +21,14 @@
     "client": {
       "inject": [
         "@deepseek-ai/dsh-api-remotes",
-        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-model-selection",
         "@deepseek-ai/dsh-client-ui-conversation"
       ],
       "platform": "web"
     }
+  },
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
   },
   "dependencies": {
     "zod": "^4.4.3"
@@ -34,8 +37,8 @@
     "react": "^18.2.0",
     "@deepseek-ai/cordis": "^4.0.1",
     "@deepseek-ai/schemastery": "^3.18.1",
-    "@deepseek-ai/dsh-typert-protocol": ">=0.1.0-rc.6 <0.3.0",
-    "@deepseek-ai/dsh-credentials": ">=0.1.0-rc.6 <0.3.0",
-    "@deepseek-ai/dsh-settings": ">=0.1.0-rc.6 <0.3.0"
+    "@deepseek-ai/dsh-typert-protocol": ">=0.1.0-rc.6 <0.3.0 || ^0.4.0-alpha.1",
+    "@deepseek-ai/dsh-credentials": ">=0.1.0-rc.6 <0.3.0 || ^0.4.0-alpha.1",
+    "@deepseek-ai/dsh-settings": ">=0.1.0-rc.6 <0.3.0 || ^0.4.0-alpha.1"
   }
 }
