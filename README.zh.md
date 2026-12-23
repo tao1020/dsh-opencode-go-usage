@@ -31,7 +31,9 @@ dsh plugin --profile web add <仓库地址或本地路径>
 
 ## 版本兼容
 
-支持 DSH `0.1.0-rc.6` 及之后版本，含 `0.2.x`。本仓库已适配两处运行时变更：
+`0.2.0` 支持 DSH `0.4.0-alpha.1`（`engines.dsh: ^0.4.0-alpha.1`）。客户端注入的依赖从已移除的 `@deepseek-ai/dsh-client-runtime` 改为 DSH 0.4 中提供 `modelDirectories` 的 `@deepseek-ai/dsh-client-ui-model-selection`。
+
+更早的 `0.1.x` 支持 DSH `0.1.0-rc.6` 与 `0.2.x`。以下运行时变更仍已适配：
 
 - `@deepseek-ai/dsh-settings` 不再导出 `settingsNamespace`（本就未使用，已移除该 import）。
 - Typert 严格 codec 现在要求 `create()` 工厂 —— Host 清单（`typert.host.js`）和客户端贡献（`client.js`）里的结果 codec 均改为 `create`，不再用 `schema`。
