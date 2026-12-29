@@ -31,7 +31,7 @@ dsh plugin --profile web add <仓库地址或本地路径>
 
 ## 版本兼容
 
-`0.2.0` 支持 DSH `0.4.0-alpha.1`（`engines.dsh: ^0.4.0-alpha.1`）。客户端注入的依赖从已移除的 `@deepseek-ai/dsh-client-runtime` 改为 DSH 0.4 中提供 `modelDirectories` 的 `@deepseek-ai/dsh-client-ui-model-selection`。
+`0.2.1` 支持 DSH `0.4.0-alpha.1` / `0.4.0-rc.1` / `0.4.1-alpha.1`（`engines.dsh: ^0.4.0-alpha.1 || 0.4.1-alpha.1`）。客户端注入的依赖从已移除的 `@deepseek-ai/dsh-client-runtime` 改为 DSH 0.4 中提供 `modelDirectories` 的 `@deepseek-ai/dsh-client-ui-model-selection`。
 
 更早的 `0.1.x` 支持 DSH `0.1.0-rc.6` 与 `0.2.x`。以下运行时变更仍已适配：
 
